@@ -1,0 +1,14 @@
+C:\Users\vreij\source\repos\AOC1\AOC1\bin\Debug\net8.0\AOC1.exe
+C:\Users\vreij\source\repos\AOC1\AOC1\bin\Debug\net8.0\AOC1.deps.json
+C:\Users\vreij\source\repos\AOC1\AOC1\bin\Debug\net8.0\AOC1.runtimeconfig.json
+C:\Users\vreij\source\repos\AOC1\AOC1\bin\Debug\net8.0\AOC1.dll
+C:\Users\vreij\source\repos\AOC1\AOC1\bin\Debug\net8.0\AOC1.pdb
+C:\Users\vreij\source\repos\AOC1\AOC1\obj\Debug\net8.0\AOC1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vreij\source\repos\AOC1\AOC1\obj\Debug\net8.0\AOC1.AssemblyInfoInputs.cache
+C:\Users\vreij\source\repos\AOC1\AOC1\obj\Debug\net8.0\AOC1.AssemblyInfo.cs
+C:\Users\vreij\source\repos\AOC1\AOC1\obj\Debug\net8.0\AOC1.csproj.CoreCompileInputs.cache
+C:\Users\vreij\source\repos\AOC1\AOC1\obj\Debug\net8.0\AOC1.dll
+C:\Users\vreij\source\repos\AOC1\AOC1\obj\Debug\net8.0\refint\AOC1.dll
+C:\Users\vreij\source\repos\AOC1\AOC1\obj\Debug\net8.0\AOC1.pdb
+C:\Users\vreij\source\repos\AOC1\AOC1\obj\Debug\net8.0\AOC1.genruntimeconfig.cache
+C:\Users\vreij\source\repos\AOC1\AOC1\obj\Debug\net8.0\ref\AOC1.dll
